@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Freelancer Rate Card</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    .pricing-card {
+      min-height: 520px;
+      transition: 0.3s;
+    }
+
+    .pricing-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    }
+
+    .price-box {
+      display: flex;
+      justify-content: center;
+      align-items: baseline;
+    }
+
+    .price-box span {
+      font-size: 18px;
+      margin-right: 4px;
+    }
+
+    .price-box h2 {
+      font-size: 40px;
+      font-weight: bold;
+    }
+
+    .premium {
+      border: 2px solid gold;
+    }
+  </style>
+</head>
+
+<body class="bg-light">
+
+  <!-- Header -->
+  <header class="text-center bg-dark text-white p-4">
+    <h1>💼 My Freelance Rate Card</h1>
+    <p>Choose the perfect plan for your project</p>
+  </header>
+
+  <!-- Pricing Section -->
+  <main class="container my-5">
+    <section class="row g-4">
+
+      <!-- BASIC -->
+      <div class="col-12 col-md-4">
+        <div class="card pricing-card text-center p-3">
+          
+          <h3 class="text-primary">Basic</h3>
+          <p>I will fix your HTML</p>
+
+          <div class="price-box my-3">
+            <span>$</span><h2>10</h2>
+          </div>
+
+          <table class="table table-striped table-hover">
+            <tr><td>HTML Fix</td><td>✔</td></tr>
+            <tr><td>Responsive</td><td>❌</td></tr>
+            <tr><td>Full Website</td><td>❌</td></tr>
+          </table>
+
+          <button class="btn btn-outline-primary mt-auto">Select Plan</button>
+        </div>
+      </div>
+
+      <!-- STANDARD -->
+      <div class="col-12 col-md-4">
+        <div class="card pricing-card text-center p-3">
+          
+          <h3 class="text-success">Standard</h3>
+          <p>I will make it Responsive</p>
+
+          <div class="price-box my-3">
+            <span>$</span><h2>50</h2>
+          </div>
+
+          <table class="table table-striped table-hover">
+            <tr><td>HTML Fix</td><td>✔</td></tr>
+            <tr><td>Responsive</td><td>✔</td></tr>
+            <tr><td>Full Website</td><td>❌</td></tr>
+          </table>
+
+          <button class="btn btn-success mt-auto">Select Plan</button>
+        </div>
+      </div>
+
+      <!-- PREMIUM -->
+      <div class="col-12 col-md-4">
+        <div class="card pricing-card text-center p-3 premium">
+          
+          <h3 class="text-warning">Premium</h3>
+          <p>I will do everything + Chai ☕</p>
+
+          <div class="price-box my-3">
+            <span>$</span><h2>100</h2>
+          </div>
+
+          <table class="table table-striped table-hover">
+            <tr><td>HTML Fix</td><td>✔</td></tr>
+            <tr><td>Responsive</td><td>✔</td></tr>
+            <tr><td>Full Website</td><td>✔</td></tr>
+          </table>
+
+          <button class="btn btn-warning mt-auto">Select Plan</button>
+        </div>
+      </div>
+
+    </section>
+  </main>
+
+</body>
+</html>
